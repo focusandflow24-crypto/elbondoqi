@@ -1,0 +1,141 @@
+#EXTM3U url-tvg="https://iptv-org.github.io/iptv/index.m3u"
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",-• ✬● AR | BEIN SPORTS ARABIC | AR  ●✬•-
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=24983&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS NEWS FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=24979&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS NEWS HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=78372&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS GLOBAL FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=24980&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS GLOBAL HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=409586&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR |  BEIN SPORTS 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=164973&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 1 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13608&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 1 FHD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=368730&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 1 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13682&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 1 HD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13681&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 2 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13607&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 2 FHD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=368731&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 2 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13680&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 2  HD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13679&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 3 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13606&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 3 FHD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=441361&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 3 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13678&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 3 HD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13677&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 4 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13605&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 4 FHD BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=441362&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 4 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13676&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 4 BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13675&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 5 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13604&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 5 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13674&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 5 BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13673&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 6 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13603&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 6 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13672&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 6 BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13587&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 7 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13602&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 7 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13576&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 7 BKP
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13669&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 8 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13611&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 8 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13688&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 9 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13610&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS 9 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=13686&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 1 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423811&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 1 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=129996&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 1 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=129997&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 1 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423812&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 2 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423813&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 2 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423814&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 2 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=129999&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 3
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423818&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 3 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=129998&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS  XTRA 3 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423816&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 3 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423817&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 4 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423819&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 4 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423822&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 4 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423821&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 4 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423820&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 5 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423823&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 5 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423826&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 5 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423825&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 5 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423824&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 6 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423827&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 6 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423830&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 6 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423829&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 6 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423828&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 7 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423831&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 7 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423834&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 7 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423833&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 7 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423832&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 8 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423835&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 8 FHD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423838&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 8 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423837&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 8 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423836&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 9 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423841&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 9 4K
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423839&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS XTRA 9 SD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=423840&extension=ts
+#EXTINF:-1 group-title="ⓣⓥ ║  BEIN PACK",AR | BEIN SPORTS ENGLISH 1 HD
+http://4kpro2.com:8789/play/live.php?mac=00:1A:79:FB:74:61&stream=141018&extension=ts
